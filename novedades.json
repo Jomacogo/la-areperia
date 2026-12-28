@@ -1,0 +1,66 @@
+{
+  "eventos": [
+    {
+      "id": "fin-de-ano-2026",
+      "nombre": "Fiesta de fin de año",
+      "texto": "Cada pedido que sirvas prende un farol. ¡Llena el pueblo de luces!",
+      "ficha": "farol", "fichaNombre": "faroles", "color": "#E8443A", "adorno": "polvora",
+      "desde": "2026-12-27", "hasta": "2027-01-06",
+      "pasos": [
+        {"fichas": 50, "arepas": 1},
+        {"fichas": 200, "minutos": 30},
+        {"fichas": 500, "arepas": 3},
+        {"fichas": 1000, "minutos": 60, "arepas": 1},
+        {"fichas": 1800, "arepas": 6},
+        {"fichas": 3000, "arepas": 10, "minutos": 90}
+      ]
+    },
+    {
+      "id": "carnaval-2027",
+      "nombre": "Carnaval de Barranquilla",
+      "texto": "Quien lo vive es quien lo goza: cada pedido te da una máscara.",
+      "ficha": "mascara", "fichaNombre": "máscaras", "color": "#2FB5D9", "adorno": "papelillo",
+      "desde": "2027-02-06", "hasta": "2027-02-09",
+      "pasos": [
+        {"fichas": 50, "arepas": 1},
+        {"fichas": 150, "minutos": 30},
+        {"fichas": 350, "arepas": 4},
+        {"fichas": 700, "minutos": 60, "arepas": 2},
+        {"fichas": 1200, "arepas": 11}
+      ]
+    }
+  ],
+  "novedades": [
+    {
+      "id": "fin-de-ano-aviso", "tipo": "evento", "desde": "2026-12-27", "hasta": "2027-01-06",
+      "titulo": "¡Empezó la Fiesta de fin de año!",
+      "texto": "Hasta el 6 de enero cada pedido prende un farol. Junta 3.000 y llévate todos los premios."
+    },
+    {
+      "id": "carnaval-pronto", "tipo": "novedad", "desde": "2027-01-30", "hasta": "2027-02-05", "avisar": true,
+      "titulo": "En una semana llega el Carnaval",
+      "texto": "El 6 de febrero empieza el Carnaval de Barranquilla, con máscaras, papelillo y más arepas de oro."
+    },
+    {
+      "id": "bienvenida", "tipo": "regalo", "desde": "2026-12-20",
+      "titulo": "¡Bienvenido a la arepería!",
+      "texto": "Toma estas arepas de oro para empezar. Son escasas: salen de las misiones y mejoran a tu equipo en todos los lugares.",
+      "arepas": 3
+    },
+    {
+      "id": "version-3", "tipo": "novedad", "desde": "2026-12-27",
+      "titulo": "La chiva trae turistas",
+      "texto": "Cada rato llega un carro lleno de turistas que pagan el doble. Además, cada estrella deja el puesto más bonito, y de noche el pueblo prende sus luces."
+    },
+    {
+      "id": "carnaval-aviso", "tipo": "evento", "desde": "2027-02-06", "hasta": "2027-02-09", "avisar": true,
+      "titulo": "¡Llegó el Carnaval!",
+      "texto": "Sirve pedidos, junta máscaras y gana arepas de oro hasta el 9 de febrero."
+    },
+    {
+      "id": "estadio-pronto", "tipo": "novedad", "desde": "2026-12-27",
+      "titulo": "Próxima parada: El estadio",
+      "texto": "Estamos construyendo el cuarto lugar, en Medellín: perros, mazorca y chuzos."
+    }
+  ]
+}
