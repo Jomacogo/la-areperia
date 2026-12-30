@@ -31,36 +31,49 @@
     }
   ],
   "novedades": [
-    {
-      "id": "fin-de-ano-aviso", "tipo": "evento", "desde": "2026-12-27", "hasta": "2027-01-06",
-      "titulo": "¡Empezó la Fiesta de fin de año!",
-      "texto": "Hasta el 6 de enero cada pedido prende un farol. Junta 3.000 y llévate todos los premios."
-    },
-    {
-      "id": "carnaval-pronto", "tipo": "novedad", "desde": "2027-01-30", "hasta": "2027-02-05", "avisar": true,
-      "titulo": "En una semana llega el Carnaval",
-      "texto": "El 6 de febrero empieza el Carnaval de Barranquilla, con máscaras, papelillo y más arepas de oro."
-    },
-    {
-      "id": "bienvenida", "tipo": "regalo", "desde": "2026-12-20",
-      "titulo": "¡Bienvenido a la arepería!",
-      "texto": "Toma estas arepas de oro para empezar. Son escasas: salen de las misiones y mejoran a tu equipo en todos los lugares.",
-      "arepas": 3
-    },
-    {
-      "id": "version-3", "tipo": "novedad", "desde": "2026-12-27",
-      "titulo": "La chiva trae turistas",
-      "texto": "Cada rato llega un carro lleno de turistas que pagan el doble. Además, cada estrella deja el puesto más bonito, y de noche el pueblo prende sus luces."
-    },
-    {
-      "id": "carnaval-aviso", "tipo": "evento", "desde": "2027-02-06", "hasta": "2027-02-09", "avisar": true,
-      "titulo": "¡Llegó el Carnaval!",
-      "texto": "Sirve pedidos, junta máscaras y gana arepas de oro hasta el 9 de febrero."
-    },
-    {
-      "id": "estadio-pronto", "tipo": "novedad", "desde": "2026-12-27",
-      "titulo": "Próxima parada: El estadio",
-      "texto": "Estamos construyendo el cuarto lugar, en Medellín: perros, mazorca y chuzos."
-    }
+    {"id": "notas-9", "tipo": "notas", "version": 9, "desde": "2026-12-29", "titulo": "Versión 1.2.0: cartas con rareza", "texto": "Las cartas de las fiestas ya no son todas iguales.", "cambios": [
+      "Cuatro rarezas: común, rara, épica y legendaria. Mientras más rara, más ayuda.",
+      "Las cartas se mejoran con monedas cuando juntas sus copias. Las que ya tenías conservan su nivel.",
+      "La primera vez que sale una rara, épica o legendaria trae un regalo.",
+      "Los sobres llegan por tiempo: 2 cada 2 horas, y otro si ves un video.",
+      "Misiones difíciles y raras que dan sobres. Están en Metas, en la pestaña Misiones.",
+      "Abrir un sobre ahora tiene su animación. Tócala si la quieres saltar.",
+      "Arreglado: el aviso de una fiesta en el buzón ya te lleva a esa fiesta.",
+      "El buzón tiene dos pestañas: Cartas, con regalos y lo importante, y Novedades, con lo que cambia en cada versión.",
+      "Cuando salga una versión nueva habrá que actualizar para seguir jugando. Así todos vamos a la par."
+    ]},
+    {"id": "notas-8", "tipo": "notas", "version": 8, "desde": "2026-12-29", "titulo": "Versión 1.1.2: arreglo del mapa", "texto": "Una corrección.", "cambios": [
+      "En algunos celulares el mapa podía quedar en blanco al crecer la arepería."
+    ]},
+    {"id": "notas-7", "tipo": "notas", "version": 7, "desde": "2026-12-29", "titulo": "Versión 1.1.1: textos completos", "texto": "Una corrección.", "cambios": [
+      "Había textos que se cortaban en celulares angostos."
+    ]},
+    {"id": "notas-6", "tipo": "notas", "version": 6, "desde": "2026-12-29", "titulo": "Versión 1.1.0: los mundos crecieron", "texto": "La primera actualización grande.", "cambios": [
+      "Mapas nuevos en todos los mundos, con más puestos y trabajadores.",
+      "Puestos hasta el nivel 500, con estrellas de colores y dos cocineros a la vez.",
+      "Viste a Doña Rosa con objetos que ayudan para siempre.",
+      "Fiestas con su propio mapa, cartas y regalos.",
+      "Arreglado: la plata guardada en otro mundo ya siempre se entrega."
+    ]},
+    {"id": "notas-5", "tipo": "notas", "version": 5, "desde": "2026-12-28", "titulo": "Versión 1.0.0: la tienda", "texto": "La tienda y los videos.", "cambios": [
+      "La tienda de arepas de oro se ve aunque no tengas ninguna, y si no carga dice por qué.",
+      "Ya funcionan los videos con premio."
+    ]},
+    {"id": "notas-4", "tipo": "notas", "version": 4, "desde": "2026-12-27", "titulo": "Versión 1.0.0: tu avance en Google", "texto": "Para no perder tu arepería.", "cambios": [
+      "Puedes guardar una copia de tu avance con tu cuenta de Google. Es opcional."
+    ]},
+    {"id": "notas-3", "tipo": "notas", "version": 3, "desde": "2026-12-27", "titulo": "Versión 1.0.0: abrimos la arepería", "texto": "El primer día.", "cambios": [
+      "Tres lugares: la plaza, la finca y la playa, con 18 platos.",
+      "La chiva trae turistas que pagan el doble.",
+      "El colibrí de la suerte y la Fiesta de fin de año."
+    ]},
+    {"id": "alumbrado", "tipo": "evento", "desde": "2026-12-29", "hasta": "2027-01-02", "titulo": "¡Empezó El alumbrado!", "texto": "Un mapa de Navidad con sus cartas y sus regalos. Entra por el gorro rojo: dura hasta el 2 de enero."},
+    {"id": "reyes", "tipo": "evento", "desde": "2027-01-03", "hasta": "2027-01-06", "avisar": true, "titulo": "¡Empezó la Noche de Reyes!", "texto": "Un callejón de faroles hasta el pesebre, con cartas y regalos nuevos. Dura hasta el 6 de enero."},
+    {"id": "carrusel", "tipo": "evento", "desde": "2027-01-07", "hasta": "2027-01-10", "avisar": true, "titulo": "¡Llegó El carrusel!", "texto": "El parque de diversiones cierra las fiestas. Dura hasta el 10 de enero."},
+    {"id": "fin-de-ano-aviso", "tipo": "evento", "desde": "2026-12-27", "hasta": "2027-01-06", "titulo": "¡Empezó la Fiesta de fin de año!", "texto": "Hasta el 6 de enero cada pedido prende un farol. Junta 3.000 y llévate todos los premios."},
+    {"id": "carnaval-pronto", "tipo": "novedad", "desde": "2027-01-30", "hasta": "2027-02-05", "avisar": true, "titulo": "En una semana llega el Carnaval", "texto": "El 6 de febrero empieza el Carnaval de Barranquilla, con máscaras, papelillo y más arepas de oro.", "importante": true},
+    {"id": "bienvenida", "tipo": "regalo", "desde": "2026-12-20", "titulo": "¡Bienvenido a la arepería!", "texto": "Toma estas arepas de oro para empezar. Son escasas: salen de las misiones y mejoran a tu equipo en todos los lugares.", "arepas": 3},
+    {"id": "carnaval-aviso", "tipo": "evento", "desde": "2027-02-06", "hasta": "2027-02-09", "avisar": true, "titulo": "¡Llegó el Carnaval!", "texto": "Sirve pedidos, junta máscaras y gana arepas de oro hasta el 9 de febrero."},
+    {"id": "estadio-pronto", "tipo": "novedad", "desde": "2026-12-27", "titulo": "Próxima parada: El estadio", "texto": "Estamos construyendo el cuarto lugar, en Medellín: perros, mazorca y chuzos.", "importante": true}
   ]
 }
