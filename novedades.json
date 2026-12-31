@@ -35,6 +35,18 @@
     {"id": "feliz-ano-antes", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-30", "titulo": "Un regalo de fin de año", "texto": "Gracias por acompañarnos a abrir la arepería. Doña Rosa te guardó estas arepas de oro para que empieces el 2027 con la despensa llena. ¡Un abrazo para ti y los tuyos!", "arepas": 10},
     {"id": "gracias-testers", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-31", "titulo": "Gracias por estar desde el principio", "texto": "La arepería todavía no abre para todo el mundo y ya está llena, gracias a ti. Cada día que juegas, cada falla que nos cuentas y cada idea que nos mandas la hace más bonita. Doña Rosa te guardó estas arepas de oro, con todo el cariño. ¡Gracias de corazón!", "arepas": 20},
     {
+      "id": "notas-15",
+      "tipo": "notas",
+      "version": 15,
+      "desde": "2026-12-31",
+      "titulo": "Versión 1.3.5: ahora sí, el colibrí",
+      "texto": "Un arreglo cortico, para que el colibrí de la suerte no se te escape.",
+      "cambios": [
+        "El colibrí llega en el primer minuto de abrir el juego y sigue viniendo todo el día. Antes tardaba mucho y dejaba de pasar después de ocho.",
+        "Si tienes una ventana abierta, el colibrí te espera."
+      ]
+    },
+    {
       "id": "notas-14",
       "tipo": "notas",
       "version": 14,
