@@ -33,6 +33,20 @@
   "novedades": [
     {"id": "gracias-testers", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-31", "titulo": "Gracias por estar desde el principio", "texto": "La arepería todavía no abre para todo el mundo y ya está llena, gracias a ti. Cada día que juegas, cada falla que nos cuentas y cada idea que nos mandas la hace más bonita. Doña Rosa te guardó estas arepas de oro, con todo el cariño. ¡Gracias de corazón!", "arepas": 20},
     {
+      "id": "notas-13",
+      "tipo": "notas",
+      "version": 13,
+      "desde": "2026-12-31",
+      "titulo": "Versión 1.3.3: arreglos",
+      "texto": "Lo grande está en la nota de la 1.3.2, aquí abajo.",
+      "cambios": [
+        "Arreglado: las fichas de franquicia compradas justo después de actualizar no llegaban.",
+        "Arreglado: al comprar el letrero ya no aparece otro muro encima del tuyo.",
+        "Notificaciones: si tu teléfono las tiene apagadas, el juego te dice y te lleva a activarlas.",
+        "Nuevo en Ajustes: entra al Discord del juego o copia el enlace."
+      ]
+    },
+    {
       "id": "notas-12",
       "tipo": "notas",
       "version": 12,
