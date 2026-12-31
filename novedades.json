@@ -31,6 +31,30 @@
     }
   ],
   "novedades": [
+    {"id": "gracias-testers", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-31", "titulo": "Gracias por estar desde el principio", "texto": "La arepería todavía no abre para todo el mundo y ya está llena, gracias a ti. Cada día que juegas, cada falla que nos cuentas y cada idea que nos mandas la hace más bonita. Doña Rosa te guardó estas arepas de oro, con todo el cariño. ¡Gracias de corazón!", "arepas": 20},
+    {
+      "id": "notas-12",
+      "tipo": "notas",
+      "version": 12,
+      "desde": "2026-12-31",
+      "titulo": "Versión 1.3.2: más mapa y arreglos",
+      "texto": "Casi todo salió de lo que nos contaron quienes prueban el juego. ¡Gracias!",
+      "cambios": [
+        "Mapas más anchos: ahora puedes mover la vista mucho más lejos.",
+        "El letrero de tu local se ve completo en todos los lugares.",
+        "Dos prendas nuevas para Doña Rosa: corona de orquídeas y delantal de pollera.",
+        "Tu ID único está en Ajustes. Cópialo si nos escribes por un problema.",
+        "Las fichas de franquicia también se pueden comprar.",
+        "En la rueda, el premio x2 ahora se ve y dice cuánto tiempo queda.",
+        "Arreglado: la pantalla quedaba negra después de algunos videos.",
+        "Arreglado: al empezar de nuevo, el nivel personal también vuelve a 1.",
+        "Arreglado: las compras se confirman mejor con Google Play."
+      ]
+    },
+    {"id": "notas-11", "tipo": "notas", "version": 11, "desde": "2026-12-30", "titulo": "Versión 1.3.1: arreglos", "texto": "Lo grande está en la nota de la 1.3.0, aquí abajo.", "cambios": [
+      "Arreglado: el aviso de la hora pico no se veía bien.",
+      "Arreglado: los nombres largos se salían del letrero."
+    ]},
     {"id": "notas-10", "tipo": "notas", "version": 10, "desde": "2026-12-30", "titulo": "Versión 1.3.0: tu franquicia", "texto": "La actualización más grande hasta ahora.", "cambios": [
       "Ponle nombre a tu franquicia: sale en el letrero de tu local. Es opcional.",
       "Clasificación semanal y de cada evento, con premios para muchos puestos.",
@@ -38,7 +62,7 @@
       "Domicilios: compra la bici, llena los pedidos del barrio y abre barrios nuevos.",
       "Clientes conocidos que vuelven, piden lo suyo y suben el precio de su plato favorito.",
       "Nivel personal con regalos, y misiones nuevas del día y de la semana.",
-      "Fichas de franquicia, que solo se ganan jugando: letreros, uniformes, luces y más para tu local.",
+      "Fichas de franquicia, que se ganan jugando: letreros, uniformes, luces y más para tu local.",
       "La rueda de la suerte, el regalo diario de la tienda y un calendario de 28 días.",
       "Toca la campana y empieza la hora pico: llega el doble de gente.",
       "El recetario: descubre qué platos saben mejor juntos.",
