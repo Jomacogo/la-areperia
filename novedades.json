@@ -31,6 +31,24 @@
     }
   ],
   "novedades": [
+    {"id": "notas-10", "tipo": "notas", "version": 10, "desde": "2026-12-30", "titulo": "Versión 1.3.0: tu franquicia", "texto": "La actualización más grande hasta ahora.", "cambios": [
+      "Ponle nombre a tu franquicia: sale en el letrero de tu local. Es opcional.",
+      "Clasificación semanal y de cada evento, con premios para muchos puestos.",
+      "Visita el local de otros jugadores y déjales una propina al día.",
+      "Domicilios: compra la bici, llena los pedidos del barrio y abre barrios nuevos.",
+      "Clientes conocidos que vuelven, piden lo suyo y suben el precio de su plato favorito.",
+      "Nivel personal con regalos, y misiones nuevas del día y de la semana.",
+      "Fichas de franquicia, que solo se ganan jugando: letreros, uniformes, luces y más para tu local.",
+      "La rueda de la suerte, el regalo diario de la tienda y un calendario de 28 días.",
+      "Toca la campana y empieza la hora pico: llega el doble de gente.",
+      "El recetario: descubre qué platos saben mejor juntos.",
+      "Títulos por tus logros y una meta que cumplimos entre todos cada semana.",
+      "Los eventos ya no tienen tope de nivel y traen más mejoras y más premios.",
+      "Mueve la vista con el dedo para recorrer tu local, y un tutorial para quien empieza.",
+      "El equipo sube hasta el nivel 40.",
+      "Pantalla más despejada: tu nivel va junto a la plata, el vestidor está en Equipo, el calendario en Metas y la chiva en Videos.",
+      "Arreglado: en algunos celulares el juego se quedaba esperando los anuncios."
+    ]},
     {"id": "notas-9", "tipo": "notas", "version": 9, "desde": "2026-12-29", "titulo": "Versión 1.2.0: cartas con rareza", "texto": "Las cartas de las fiestas ya no son todas iguales.", "cambios": [
       "Cuatro rarezas: común, rara, épica y legendaria. Mientras más rara, más ayuda.",
       "Las cartas se mejoran con monedas cuando juntas sus copias. Las que ya tenías conservan su nivel.",
