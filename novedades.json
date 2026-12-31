@@ -35,6 +35,18 @@
     {"id": "feliz-ano-antes", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-30", "titulo": "Un regalo de fin de año", "texto": "Gracias por acompañarnos a abrir la arepería. Doña Rosa te guardó estas arepas de oro para que empieces el 2027 con la despensa llena. ¡Un abrazo para ti y los tuyos!", "arepas": 10},
     {"id": "gracias-testers", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-31", "titulo": "Gracias por estar desde el principio", "texto": "La arepería todavía no abre para todo el mundo y ya está llena, gracias a ti. Cada día que juegas, cada falla que nos cuentas y cada idea que nos mandas la hace más bonita. Doña Rosa te guardó estas arepas de oro, con todo el cariño. ¡Gracias de corazón!", "arepas": 20},
     {
+      "id": "notas-16",
+      "tipo": "notas",
+      "version": 16,
+      "desde": "2026-12-31",
+      "titulo": "Versión 1.3.6: la clasificación suma todo",
+      "texto": "Varios nos contaron que subían de nivel y ganaban estrellas, y sus puntos no se movían. Tenían razón. ¡Gracias por avisar!",
+      "cambios": [
+        "La clasificación de la semana ya no tiene tope: cada nivel, estrella, obra, cliente y domicilio suma siempre.",
+        "Los puntos que el tope te quitó esta semana te llegan al actualizar."
+      ]
+    },
+    {
       "id": "notas-15",
       "tipo": "notas",
       "version": 15,
