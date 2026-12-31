@@ -31,7 +31,26 @@
     }
   ],
   "novedades": [
+    {"id": "feliz-ano-2027", "tipo": "regalo", "desde": "2027-01-01", "hasta": "2027-01-30", "letrero": true, "avisar": true, "titulo": "¡Feliz año 2027!", "texto": "Que este año no te falten la salud, la plata ni las arepas calientes. De parte de Doña Rosa y de todo el equipo, este regalo es para ti.", "arepas": 27},
+    {"id": "feliz-ano-antes", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-30", "titulo": "Un regalo de fin de año", "texto": "Gracias por acompañarnos a abrir la arepería. Doña Rosa te guardó estas arepas de oro para que empieces el 2027 con la despensa llena. ¡Un abrazo para ti y los tuyos!", "arepas": 10},
     {"id": "gracias-testers", "tipo": "regalo", "desde": "2026-12-31", "hasta": "2027-01-31", "titulo": "Gracias por estar desde el principio", "texto": "La arepería todavía no abre para todo el mundo y ya está llena, gracias a ti. Cada día que juegas, cada falla que nos cuentas y cada idea que nos mandas la hace más bonita. Doña Rosa te guardó estas arepas de oro, con todo el cariño. ¡Gracias de corazón!", "arepas": 20},
+    {
+      "id": "notas-14",
+      "tipo": "notas",
+      "version": 14,
+      "desde": "2026-12-31",
+      "titulo": "Versión 1.3.4: un chef para los domicilios",
+      "texto": "Y dos regalos de año nuevo para todos, en Cartas.",
+      "cambios": [
+        "Los domicilios tienen su propia ventana y un chef que solo hace los pedidos del barrio: se llenan mucho más rápido. Cuando no hay, les ayuda a los clientes.",
+        "Año nuevo: un regalo ya mismo y otro desde la medianoche. Se pueden recibir hasta el 30 de enero.",
+        "La Navidad dura tres días más: El alumbrado va hasta el 5 de enero, la Noche de Reyes del 6 al 9 y El carrusel del 10 al 13.",
+        "Un adorno nuevo para tu mapa en Mis monedas: el guayacán en flor.",
+        "Arreglado: el colibrí de la suerte volvió a aparecer.",
+        "Arreglado: los conocidos con prisa se iban sin dar tiempo de atenderlos. Ahora esperan más.",
+        "Arreglado: a veces el premio de un video no llegaba."
+      ]
+    },
     {
       "id": "notas-13",
       "tipo": "notas",
@@ -123,9 +142,9 @@
       "La chiva trae turistas que pagan el doble.",
       "El colibrí de la suerte y la Fiesta de fin de año."
     ]},
-    {"id": "alumbrado", "tipo": "evento", "desde": "2026-12-29", "hasta": "2027-01-02", "titulo": "¡Empezó El alumbrado!", "texto": "Un mapa de Navidad con sus cartas y sus regalos. Entra por el gorro rojo: dura hasta el 2 de enero."},
-    {"id": "reyes", "tipo": "evento", "desde": "2027-01-03", "hasta": "2027-01-06", "avisar": true, "titulo": "¡Empezó la Noche de Reyes!", "texto": "Un callejón de faroles hasta el pesebre, con cartas y regalos nuevos. Dura hasta el 6 de enero."},
-    {"id": "carrusel", "tipo": "evento", "desde": "2027-01-07", "hasta": "2027-01-10", "avisar": true, "titulo": "¡Llegó El carrusel!", "texto": "El parque de diversiones cierra las fiestas. Dura hasta el 10 de enero."},
+    {"id": "alumbrado", "tipo": "evento", "desde": "2026-12-29", "hasta": "2027-01-05", "titulo": "¡Empezó El alumbrado!", "texto": "Un mapa de Navidad con sus cartas y sus regalos. Entra por el gorro rojo: dura hasta el 5 de enero."},
+    {"id": "reyes", "tipo": "evento", "desde": "2027-01-06", "hasta": "2027-01-09", "avisar": true, "titulo": "¡Empezó la Noche de Reyes!", "texto": "Un callejón de faroles hasta el pesebre, con cartas y regalos nuevos. Dura hasta el 9 de enero."},
+    {"id": "carrusel", "tipo": "evento", "desde": "2027-01-10", "hasta": "2027-01-13", "avisar": true, "titulo": "¡Llegó El carrusel!", "texto": "El parque de diversiones cierra las fiestas. Dura hasta el 13 de enero."},
     {"id": "fin-de-ano-aviso", "tipo": "evento", "desde": "2026-12-27", "hasta": "2027-01-06", "titulo": "¡Empezó la Fiesta de fin de año!", "texto": "Hasta el 6 de enero cada pedido prende un farol. Junta 3.000 y llévate todos los premios."},
     {"id": "carnaval-pronto", "tipo": "novedad", "desde": "2027-01-30", "hasta": "2027-02-05", "avisar": true, "titulo": "En una semana llega el Carnaval", "texto": "El 6 de febrero empieza el Carnaval de Barranquilla, con máscaras, papelillo y más arepas de oro.", "importante": true},
     {"id": "bienvenida", "tipo": "regalo", "desde": "2026-12-20", "titulo": "¡Bienvenido a la arepería!", "texto": "Toma estas arepas de oro para empezar. Son escasas: salen de las misiones y mejoran a tu equipo en todos los lugares.", "arepas": 3},
